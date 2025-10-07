@@ -1,4 +1,4 @@
-Library: D:\Programming\Unity Files\Projects\Andrew-Arcade-Apps\Driver\Temp\BurstOutput\Data\Plugins\lib_burst_generated
+Library: C:\Users\scrom\OneDrive\Desktop\Unity Projects\Andrew Arcade\driver\Temp\BurstOutput\Data\Plugins\lib_burst_generated
 --platform=Linux
 --backend=burst-llvm-16
 --target=X64_SSE2
@@ -8,10 +8,10 @@ Library: D:\Programming\Unity Files\Projects\Andrew-Arcade-Apps\Driver\Temp\Burs
 --float-precision=Standard
 --target-framework=NetFramework
 --generate-link-xml=Temp\burst.link.xml
---temp-folder=D:\Programming\Unity Files\Projects\Andrew-Arcade-Apps\Driver\Temp\Burst
---key-folder=D:/Programming/Unity Files/Editors/6000.0.25f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport
---decode-folder=D:\Programming\Unity Files\Projects\Andrew-Arcade-Apps\Driver\Library\Burst
---output=D:\Programming\Unity Files\Projects\Andrew-Arcade-Apps\Driver\Temp\BurstOutput\Data\Plugins\lib_burst_generated
+--temp-folder=C:\Users\scrom\OneDrive\Desktop\Unity Projects\Andrew Arcade\driver\Temp\Burst
+--key-folder=C:/Program Files/Unity/Hub/Editor/6000.0.25f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport
+--decode-folder=C:\Users\scrom\OneDrive\Desktop\Unity Projects\Andrew Arcade\driver\Library\Burst
+--output=C:\Users\scrom\OneDrive\Desktop\Unity Projects\Andrew Arcade\driver\Temp\BurstOutput\Data\Plugins\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
 
 --method=Unity.Burst.BurstCompiler+BurstCompilerHelper, Unity.Burst, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::IsBurstEnabled()--8c2be93e18276203cbd918daa2748a10
@@ -67,10 +67,10 @@ Library: D:\Programming\Unity Files\Projects\Andrew-Arcade-Apps\Driver\Temp\Burs
 --float-precision=Standard
 --target-framework=NetFramework
 --generate-link-xml=Temp\burst.link.xml
---temp-folder=D:\Programming\Unity Files\Projects\Andrew-Arcade-Apps\Driver\Temp\Burst
---key-folder=D:/Programming/Unity Files/Editors/6000.0.25f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport
---decode-folder=D:\Programming\Unity Files\Projects\Andrew-Arcade-Apps\Driver\Library\Burst
---output=D:\Programming\Unity Files\Projects\Andrew-Arcade-Apps\Driver\Temp\BurstOutput\Data\Plugins\lib_burst_generated
+--temp-folder=C:\Users\scrom\OneDrive\Desktop\Unity Projects\Andrew Arcade\driver\Temp\Burst
+--key-folder=C:/Program Files/Unity/Hub/Editor/6000.0.25f1/Editor/Data/PlaybackEngines/LinuxStandaloneSupport
+--decode-folder=C:\Users\scrom\OneDrive\Desktop\Unity Projects\Andrew Arcade\driver\Library\Burst
+--output=C:\Users\scrom\OneDrive\Desktop\Unity Projects\Andrew Arcade\driver\Temp\BurstOutput\Data\Plugins\lib_burst_generated
 --pdb-search-paths=Temp/ManagedSymbols/
 
 --method=Unity.Burst.BurstCompiler+BurstCompilerHelper, Unity.Burst, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null::IsBurstEnabled()--8c2be93e18276203cbd918daa2748a10
